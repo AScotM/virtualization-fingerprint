@@ -1,0 +1,7 @@
+/virtualization-fingerprint
+*.test
+coverage.out
+/before.json
+/after.json
+/machine.json
+/machine.csv
